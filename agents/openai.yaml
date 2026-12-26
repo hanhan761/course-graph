@@ -1,0 +1,4 @@
+interface:
+  display_name: "课程知识图谱"
+  short_description: "把教材和教学资源整理为有向知识图谱。适用于课程知识点提取、先修关系核查、微课挂接与离线浏览。"
+  default_prompt: "用 $course-graph 把这份课程材料做成课程知识图谱示例，并列出待核验项。"

@@ -1,0 +1,38 @@
+{
+  "title": "力矩与力臂",
+  "nodes": [
+    {
+      "id": "line",
+      "name": "力的作用线",
+      "definition": "经过作用点且与力的方向平行的直线。",
+      "source": "自编示例：平面力系与力矩"
+    },
+    {
+      "id": "arm",
+      "name": "力臂",
+      "definition": "在平面问题中，矩心到力的作用线的垂直距离。",
+      "source": "自编示例：平面力系与力矩",
+      "resource": "arm.html"
+    },
+    {
+      "id": "moment",
+      "name": "力矩",
+      "definition": "平面中力对点的矩的大小等于力的大小乘力臂。",
+      "source": "自编示例：平面力系与力矩"
+    }
+  ],
+  "edges": [
+    {
+      "from": "line",
+      "to": "arm",
+      "relation": "先修",
+      "source": "示例教学顺序：先作作用线，再量力臂，最后算力矩。"
+    },
+    {
+      "from": "arm",
+      "to": "moment",
+      "relation": "先修",
+      "source": "示例教学顺序：先作作用线，再量力臂，最后算力矩。"
+    }
+  ]
+}
