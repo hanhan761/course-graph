@@ -1,3 +1,5 @@
+![Course Graph · 课程知识图谱](assets/course-graph-overview.png)
+
 # course-graph · 课程知识图谱
 
 把教材和教学资源整理为有向知识图谱。适用于课程知识点提取、先修关系核查、微课挂接与离线浏览。
